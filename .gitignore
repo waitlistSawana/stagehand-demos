@@ -33,9 +33,6 @@ lerna-debug.log*
 *~
 .DS_Store
 
-# Cursor team configuration (tracked in git)
-# .cursor/ is tracked as team configuration
-
 # Testing
 coverage/
 .nyc_output/
