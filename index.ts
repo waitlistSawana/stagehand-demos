@@ -4,6 +4,7 @@ import { Stagehand } from "@browserbasehq/stagehand";
 async function main() {
   const stagehand = new Stagehand({
     env: "BROWSERBASE",
+    model: "google/gemini-2.5-flash",
   });
 
   await stagehand.init();

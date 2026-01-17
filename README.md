@@ -13,7 +13,13 @@ Stagehand is an SDK for automating browsers. It's built on top of [Playwright](h
 Get ready for a show-stopping development experience. Just run:
 
 ```bash
-npm start
+pnpm start
+```
+
+或者运行 demos 文件夹中的示例：
+
+```bash
+pnpm tsx demos/01-local-browser.ts
 ```
 
 ## What's Next?
@@ -32,4 +38,8 @@ We have custom .cursorrules for this project. It'll help quite a bit with writin
 
 ### Run on Local
 
-To run on a local browser, add your API keys to .env and change `env: "LOCAL"` to `env: "BROWSERBASE"` in [stagehand.config.ts](stagehand.config.ts).
+To run on a local browser, add your API keys to .env and change `env: "BROWSERBASE"` to `env: "LOCAL"` in [index.ts](index.ts).
+
+### Demos
+
+查看 [demos/](demos/) 文件夹获取更多示例，包括不同模型配置和本地浏览器测试。
